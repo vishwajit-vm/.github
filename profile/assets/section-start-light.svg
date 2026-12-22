@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 150" width="1500" height="150" role="img" aria-label="Start in a minute">
+<defs><pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.6" fill="#15130f" fill-opacity="0.13"/></pattern></defs>
+<rect width="1500" height="150" fill="#f3efe6"/><rect width="1500" height="150" fill="url(#d)"/>
+<rect x="44" y="40" width="64" height="64" rx="16" fill="#15130f" stroke="#15130f" stroke-width="2"/>
+<text x="76" y="86" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="800" fill="#ff5b1f">$</text>
+<text x="132" y="88" font-family="'Inter Tight','Inter','Helvetica Neue',Arial,ui-sans-serif,system-ui,sans-serif" font-size="56" font-weight="900" letter-spacing="-2" fill="#15130f">Start in a minute</text>
+<text x="1456" y="84" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#5b554b">copy each command with the <tspan fill="#ff5b1f">button on its right</tspan> →</text>
+</svg>
