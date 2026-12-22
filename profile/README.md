@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="100%" alt="Strutvane: the TypeScript framework for business web apps. Write a migration; get the API, the admin screens and sign-in, as code you own.">
+    <img src="assets/hero-light.svg" width="100%" alt="Strutvane: the TypeScript framework for business apps. Open source, MIT.">
   </picture>
 </a>
 
@@ -36,12 +36,12 @@ Every file it writes is yours to read and change. [Read the guide →](https://s
 
 | | Package | What it gives you |
 |---|---|---|
-| 🧱 | [**strutvane-framework**](https://github.com/vishwajit-vm/strutvane-framework) · `@strutvane/framework` | Routing, models and migrations, the generated API, queues, mail, cache and the `node strut` command line |
-| 🔐 | [**strutvane-auth**](https://github.com/vishwajit-vm/strutvane-auth) · `@strutvane/auth` | Sign-in, passkeys, two-factor, API tokens, roles and teams |
-| 🖥️ | [**strutvane-ui**](https://github.com/vishwajit-vm/strutvane-ui) · `@strutvane/ui` | The admin screens, built from your tables |
-| 🎨 | [**design-crisp**](https://github.com/vishwajit-vm/strutvane-design-crisp) · [**design-vivid**](https://github.com/vishwajit-vm/strutvane-design-vivid) | The look of the admin: pick one, change it any time |
-| 🚀 | [**create-strutvane**](https://github.com/vishwajit-vm/create-strutvane) · `npm create strutvane` | The installer |
-| 📖 | [**strutvane-docs**](https://github.com/vishwajit-vm/strutvane-docs) | The documentation site |
+| [**strutvane-framework**](https://github.com/vishwajit-vm/strutvane-framework) · `@strutvane/framework` | Routing, models and migrations, the generated API, queues, mail, cache and the `node strut` command line |
+| [**strutvane-auth**](https://github.com/vishwajit-vm/strutvane-auth) · `@strutvane/auth` | Sign-in, passkeys, two-factor, API tokens, roles and teams |
+| [**strutvane-ui**](https://github.com/vishwajit-vm/strutvane-ui) · `@strutvane/ui` | The admin screens, built from your tables |
+| [**design-crisp**](https://github.com/vishwajit-vm/strutvane-design-crisp) · [**design-vivid**](https://github.com/vishwajit-vm/strutvane-design-vivid) | The look of the admin: pick one, change it any time |
+| [**create-strutvane**](https://github.com/vishwajit-vm/create-strutvane) · `npm create strutvane` | The installer |
+| [**strutvane-docs**](https://github.com/vishwajit-vm/strutvane-docs) | The documentation site |
 
 **Add-ons** install with one command, `node strut add <name>`: Redis, health checks, social login, search, charts, import and export, the log viewer, the queue dashboard, the inspector, dashboards and observability. [See the catalogue →](https://strutvane-docs.vercel.app/docs/latest/packages/catalogue/)
 
