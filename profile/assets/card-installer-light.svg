@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="Installer: A few questions, then a ready app: database, sign-in, sample data and the admin, set up for you.">
+<defs><pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.6" fill="#15130f" fill-opacity="0.13"/></pattern></defs><rect width="720" height="300" fill="#f3efe6"/><rect width="720" height="300" fill="url(#d)"/>
+<rect x="21" y="22" width="684" height="264" rx="22" fill="#15130f"/><rect x="14" y="14" width="684" height="264" rx="22" fill="#fffdf8" stroke="#15130f" stroke-width="3"/>
+<rect x="14" y="14" width="684" height="16" rx="8" fill="#ffe07a"/>
+<rect x="14" y="22" width="684" height="8" fill="#ffe07a"/>
+<line x1="14" y1="30" x2="698" y2="30" stroke="#15130f" stroke-width="3"/>
+<rect x="44" y="52" width="77" height="34" rx="17" fill="#ffe07a" stroke="#15130f" stroke-width="2.4"/><text x="82.5" y="75" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="16" font-weight="700" fill="#15130f">START</text>
+<text x="44" y="134" font-family="'Inter Tight','Inter','Helvetica Neue',Arial,ui-sans-serif,system-ui,sans-serif" font-size="48" font-weight="900" letter-spacing="-1.6" fill="#15130f">Installer</text>
+<text x="46" y="168" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" fill="#ff5b1f">npm create strutvane</text>
+<text x="44" y="206" font-family="'Inter','Helvetica Neue',Arial,ui-sans-serif,system-ui,sans-serif" font-size="20" fill="#5b554b">A few questions, then a ready app:</text><text x="44" y="233" font-family="'Inter','Helvetica Neue',Arial,ui-sans-serif,system-ui,sans-serif" font-size="20" fill="#5b554b">database, sign-in, sample data</text><text x="44" y="260" font-family="'Inter','Helvetica Neue',Arial,ui-sans-serif,system-ui,sans-serif" font-size="20" fill="#5b554b">and the admin, set up for you.</text>
+<g transform="translate(626 52)"><circle cx="22" cy="17" r="22" fill="#fffdf8" stroke="#15130f" stroke-width="2.4"/><path d="M13 17h17M24 10l7 7-7 7" fill="none" stroke="#15130f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

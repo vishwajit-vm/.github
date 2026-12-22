@@ -16,40 +16,53 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@strutvane/framework"><img alt="framework on npm" src="https://img.shields.io/npm/v/@strutvane/framework?label=framework&labelColor=15130f&color=ffe07a&style=flat-square"></a>
-  <a href="https://www.npmjs.com/package/create-strutvane"><img alt="create-strutvane on npm" src="https://img.shields.io/npm/v/create-strutvane?label=create-strutvane&labelColor=15130f&color=b8f0d6&style=flat-square"></a>
-  <a href="https://github.com/vishwajit-vm/strutvane/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-bde3ff?labelColor=15130f&style=flat-square"></a>
+  <a href="https://www.npmjs.com/package/create-strutvane"><img alt="create-strutvane on npm" src="https://img.shields.io/npm/v/create-strutvane?label=create-strutvane&labelColor=15130f&color=a6ebcf&style=flat-square"></a>
+  <a href="https://github.com/vishwajit-vm/strutvane/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-c9b8ff?labelColor=15130f&style=flat-square"></a>
 </p>
 
-## Start in a minute
+<br>
+
+<a href="https://strutvane-docs.vercel.app/docs/latest/introduction/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/quickstart-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/quickstart-light.svg">
+    <img src="assets/quickstart-light.svg" width="100%" alt="Start in a minute: npm create strutvane@latest my-app, then npm run dev, node strut make:migration create_posts_table --seeder and node strut migrate.">
+  </picture>
+</a>
+
+<details>
+<summary><b>Copy the commands</b></summary>
 
 ```bash
-npm create strutvane@latest my-app   # asks a few questions, sets everything up
-cd my-app && npm run dev             # the API and the admin, on one port
-
+npm create strutvane@latest my-app
+cd my-app && npm run dev
 node strut make:migration create_posts_table --seeder
-node strut migrate                   # the table, its API, its admin screen and a menu entry
+node strut migrate
 ```
 
-Every file it writes is yours to read and change. [Read the guide →](https://strutvane-docs.vercel.app/docs/latest/introduction/)
+</details>
 
-## The core
+<br>
 
-| Package | What it gives you |
-|---|---|
-| [**strutvane-framework**](https://github.com/vishwajit-vm/strutvane-framework) · `@strutvane/framework` | Routing, models and migrations, the generated API, queues, mail, cache and the `node strut` command line |
-| [**strutvane-auth**](https://github.com/vishwajit-vm/strutvane-auth) · `@strutvane/auth` | Sign-in, passkeys, two-factor, API tokens, roles and teams |
-| [**strutvane-ui**](https://github.com/vishwajit-vm/strutvane-ui) · `@strutvane/ui` | The admin screens, built from your tables |
-| [**design-crisp**](https://github.com/vishwajit-vm/strutvane-design-crisp) · [**design-vivid**](https://github.com/vishwajit-vm/strutvane-design-vivid) | The look of the admin: pick one, change it any time |
-| [**create-strutvane**](https://github.com/vishwajit-vm/create-strutvane) · `npm create strutvane` | The installer |
-| [**strutvane-docs**](https://github.com/vishwajit-vm/strutvane-docs) | The documentation site |
+<p align="center">
+  <a href="https://github.com/vishwajit-vm/strutvane-framework"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-framework-dark.svg"><img src="assets/card-framework-light.svg" width="49%" alt="Framework: routing, models and migrations, the generated API, queues, mail, cache and the node strut command line."></picture></a>
+  <a href="https://github.com/vishwajit-vm/strutvane-auth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-auth-dark.svg"><img src="assets/card-auth-light.svg" width="49%" alt="Auth: sign-in, passkeys, two-factor, API tokens, roles and teams."></picture></a>
+  <a href="https://github.com/vishwajit-vm/strutvane-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ui-dark.svg"><img src="assets/card-ui-light.svg" width="49%" alt="UI: the admin screens, built from your tables."></picture></a>
+  <a href="https://github.com/vishwajit-vm/strutvane-design-crisp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-designs-dark.svg"><img src="assets/card-designs-light.svg" width="49%" alt="Designs: the look of the admin, Crisp or Vivid."></picture></a>
+  <a href="https://github.com/vishwajit-vm/create-strutvane"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-installer-dark.svg"><img src="assets/card-installer-light.svg" width="49%" alt="Installer: npm create strutvane sets up a ready app."></picture></a>
+  <a href="https://strutvane-docs.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-docs-dark.svg"><img src="assets/card-docs-light.svg" width="49%" alt="Docs: friendly guides for every version."></picture></a>
+</p>
 
-**Add-ons** install with one command, `node strut add <name>`: Redis, health checks, social login, search, charts, import and export, the log viewer, the queue dashboard, the inspector, dashboards and observability. [See the catalogue →](https://strutvane-docs.vercel.app/docs/latest/packages/catalogue/)
+<p align="center">
+  <b>Add-ons</b>, one command each (<code>node strut add &lt;name&gt;</code>): Redis · health checks · social login · search · charts · import and export · log viewer · queue dashboard · inspector · dashboards · observability<br>
+  <a href="https://strutvane-docs.vercel.app/docs/latest/packages/catalogue/"><b>See the catalogue →</b></a>
+</p>
 
-## How we build
+<br>
 
-- **Secure by default.** Access is denied until a policy allows it, and every package is security-reviewed before release.
-- **Tested before it ships.** Every release passes its tests on Linux, Windows and macOS.
-- **Yours to own.** Generated code is plain TypeScript in your app, not hidden behind the framework.
-- **Open.** MIT-licensed, decisions recorded in the open in [the hub](https://github.com/vishwajit-vm/strutvane).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg">
+  <img src="assets/principles-light.svg" width="100%" alt="How we build: secure by default; tested on Linux, Windows and macOS; generated code is yours to own; open source under the MIT licence.">
+</picture>
 
-<sub>Strutvane is built by <a href="https://github.com/vishwajitvm">Vishwajit VM</a>. Found a security issue? Please report it privately through the <a href="https://github.com/vishwajit-vm/strutvane/security/policy">security policy</a>, not in a public issue.</sub>
+<p align="center"><sub>Built by <a href="https://github.com/vishwajitvm">Vishwajit VM</a> · Found a security issue? Report it privately through the <a href="https://github.com/vishwajit-vm/strutvane/security/policy">security policy</a>.</sub></p>
