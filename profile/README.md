@@ -34,8 +34,8 @@ Every file it writes is yours to read and change. [Read the guide →](https://s
 
 ## The core
 
-| | Package | What it gives you |
-|---|---|---|
+| Package | What it gives you |
+|---|---|
 | [**strutvane-framework**](https://github.com/vishwajit-vm/strutvane-framework) · `@strutvane/framework` | Routing, models and migrations, the generated API, queues, mail, cache and the `node strut` command line |
 | [**strutvane-auth**](https://github.com/vishwajit-vm/strutvane-auth) · `@strutvane/auth` | Sign-in, passkeys, two-factor, API tokens, roles and teams |
 | [**strutvane-ui**](https://github.com/vishwajit-vm/strutvane-ui) · `@strutvane/ui` | The admin screens, built from your tables |
