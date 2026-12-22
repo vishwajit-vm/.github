@@ -22,25 +22,36 @@
 
 <br>
 
-<a href="https://strutvane-docs.vercel.app/docs/latest/introduction/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/quickstart-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/quickstart-light.svg">
-    <img src="assets/quickstart-light.svg" width="100%" alt="Start in a minute: npm create strutvane@latest my-app, then npm run dev, node strut make:migration create_posts_table --seeder and node strut migrate.">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-start-dark.svg">
+  <img src="assets/section-start-light.svg" width="100%" alt="Start in a minute">
+</picture>
 
-<details>
-<summary><b>Copy the commands</b></summary>
+**1 · Create your app** &nbsp;<sub>a few questions, then everything is set up</sub>
 
 ```bash
 npm create strutvane@latest my-app
+```
+
+**2 · Run it** &nbsp;<sub>the API and the admin, on one port</sub>
+
+```bash
 cd my-app && npm run dev
+```
+
+**3 · Add a table** &nbsp;<sub>with sample data to try it</sub>
+
+```bash
 node strut make:migration create_posts_table --seeder
+```
+
+**4 · Build it** &nbsp;<sub>the table, its API, its admin screen and a menu entry</sub>
+
+```bash
 node strut migrate
 ```
 
-</details>
+<sub>Every file it writes is yours to read and change. <a href="https://strutvane-docs.vercel.app/docs/latest/introduction/">Read the guide →</a></sub>
 
 <br>
 
